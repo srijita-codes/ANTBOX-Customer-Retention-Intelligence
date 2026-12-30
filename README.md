@@ -1,6 +1,6 @@
 # ANTBOX – Customer Retention Intelligence Platform
 
-🚀 LIVE DEMO – Open Dashboard
+🚀 **[LIVE DEMO – Open Dashboard](https://antbox-customer-retention-intelligence.streamlit.app/)**
 
 An end-to-end customer churn prediction and retention intelligence platform built using Python, Machine Learning and Streamlit.
 
