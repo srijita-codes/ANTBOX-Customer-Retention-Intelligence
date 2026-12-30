@@ -1,6 +1,9 @@
 # ANTBOX – Customer Retention Intelligence Platform
 
-An end-to-end customer analytics and churn prediction platform built to analyse customer behaviour, identify potential churn risks, and support data-driven retention strategies.
+🚀 LIVE DEMO – Open Dashboard
+
+An end-to-end customer churn prediction and retention intelligence platform built using Python, Machine Learning and Streamlit.
+
 
 ## Project Overview
 
