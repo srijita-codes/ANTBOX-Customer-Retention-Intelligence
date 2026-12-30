@@ -1,0 +1,18 @@
+{
+    "model_name": "Regularised Logistic Regression",
+    "target": "Churn",
+    "features": [
+        "Recency_Days",
+        "Tenure_Days",
+        "Total_Spend",
+        "Invoice_Count",
+        "Product_Count",
+        "Transaction_Lines",
+        "Average_Order_Value"
+    ],
+    "classes": [
+        0,
+        1
+    ],
+    "sklearn_version": "1.6.1"
+}
