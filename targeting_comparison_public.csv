@@ -1,0 +1,4 @@
+Policy,Customers_Targeted,Budget_Used,Budget_Remaining,Expected_Benefit,Expected_Net_Profit,ROI_Percent,Observed_Churn_Rate
+A - Recency Heuristic,333,4995,5,0.0,-4995.0,-100.0,88.28828828828829
+B - Churn Only,333,4995,5,0.0,-4995.0,-100.0,89.7897897897898
+C - Expected Value,333,4995,5,13118.542992065964,8123.542992065964,162.6334933346539,33.63363363363364
